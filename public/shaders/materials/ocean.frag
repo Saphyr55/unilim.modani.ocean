@@ -1,3 +1,5 @@
+// Based on https://gikster.dev/posts/Ocean-Simulation/
+
 #include "../common/hash.glsl"
 #include "../common/noise.glsl"
 #include "../common/sky.glsl"

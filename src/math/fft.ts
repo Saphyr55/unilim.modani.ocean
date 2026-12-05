@@ -1,3 +1,5 @@
+// Ref: https://en.wikipedia.org/wiki/Fast_Fourier_transform
+
 import { N, TAU } from '../simulator-config';
 
 // FFT 1D inverse radix-2. N=64 implique 6 bits pour l'inversion.
