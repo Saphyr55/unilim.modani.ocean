@@ -38,12 +38,6 @@ export const createOceanScene = (renderer: Renderer): void => {
         vertexShader: OCEAN_VERTEX,
         fragmentShader: OCEAN_FRAGMENT
     });
-
-    console.log(
-        OCEAN_VERTEX.split('\n')
-            .map((line, i) => `${i + 1}: ${line}`)
-            .join('\n')
-    );
     
     const mesh: THREE.Mesh = new THREE.Mesh(geometry, material);
 
