@@ -76,7 +76,7 @@ export const createBoatScene = (renderer: Renderer, boat: Boat): void => {
 
     // Load the detailed visual model; the physical hull above remains the simulation proxy.
     const loader: GLTFLoader = new GLTFLoader();
-    loader.load('/models/ship.glb', ({ scene: model }) => {
+    loader.load('/unilim.modani.ocean/models/ship.glb', ({ scene: model }) => {
 
         const orientedModel = new THREE.Group();
         orientedModel.add(model);
@@ -93,11 +93,11 @@ export const createBoatScene = (renderer: Renderer, boat: Boat): void => {
         orientedModel.updateMatrixWorld(true);
         bounds.setFromObject(orientedModel);
         const orientedSize: THREE.Vector3 = bounds.getSize(new THREE.Vector3());
-        
+
         // Make the rendered ship easier to read against the wide ocean scene.
         const target = new THREE.Vector3(
-            boat.halfExtents[0], 
-            boat.halfExtents[1], 
+            boat.halfExtents[0],
+            boat.halfExtents[1],
             boat.halfExtents[2]
         );
 

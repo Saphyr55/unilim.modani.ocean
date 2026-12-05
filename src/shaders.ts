@@ -36,13 +36,13 @@ export const loadShader = async (url: string, stack: string[] = []): Promise<str
     return result;
 }
 
-export const [SKY_VERTEX, SKY_FRAGMENT] = await Promise.all([
-    loadShader('/shaders/materials/sky.vert'),
-    loadShader('/shaders/materials/sky.frag')
-]);
+export const [SKY_VERTEX, SKY_FRAGMENT] = [
+    await loadShader('/unilim.modani.ocean/shaders/materials/sky.vert'),
+    await loadShader('/unilim.modani.ocean/shaders/materials/sky.frag')
+];
 
-export const [OCEAN_VERTEX, OCEAN_FRAGMENT] = await Promise.all([
-    loadShader('/shaders/materials/ocean.vert'),
-    loadShader('/shaders/materials/ocean.frag')
-]);
+export const [OCEAN_VERTEX, OCEAN_FRAGMENT] = [
+    await loadShader('/unilim.modani.ocean/shaders/materials/ocean.vert'),
+    await loadShader('/unilim.modani.ocean/shaders/materials/ocean.frag')
+];
 
