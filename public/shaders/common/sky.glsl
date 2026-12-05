@@ -21,19 +21,11 @@ vec3 skyColor(vec3 direction)
     vec3 zenithDayColor = vec3(0.16, 0.36, 0.7);
     vec3 zenithSunsetColor = vec3(0.06, 0.1, 0.28);
 
-    vec3 zenithColor = mix(
-            zenithDayColor,
-            zenithSunsetColor,
-            sunset);
+    vec3 zenithColor = mix(zenithDayColor, zenithSunsetColor, sunset);
 
-    float skyHeight = pow(
-            clamp(direction.y, 0.0, 1.0),
-            0.45);
+    float skyHeight = pow(clamp(direction.y, 0.0, 1.0), 0.45);
 
-    vec3 color = mix(
-            horizonColor,
-            zenithColor,
-            skyHeight);
+    vec3 color = mix(horizonColor, zenithColor, skyHeight);
 
     float sunIntensity = max(dot(direction, uSun), 0.0);
 
