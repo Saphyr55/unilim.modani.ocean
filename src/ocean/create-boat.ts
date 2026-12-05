@@ -103,7 +103,7 @@ export const createBoatScene = (renderer: Renderer, boat: Boat): void => {
 
         const scale = new THREE.Vector3(
             target.x / orientedSize.x * 4,
-            target.y / orientedSize.y * 20,
+            target.y / orientedSize.y * 25,
             target.z / orientedSize.z * 2.5,
         );
 

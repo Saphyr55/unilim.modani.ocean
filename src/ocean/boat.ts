@@ -42,7 +42,7 @@ export const createBoat = (): Boat => {
         boatMesh: new THREE.Group(),
         halfExtents: [1.5, 0.5, 6],
         momentsOfInertia: [0, 0, 0],
-        mass: 18_000,
+        mass: 20_000,
     };
 
     boat.momentsOfInertia = [
