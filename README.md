@@ -23,8 +23,8 @@ Russian archipelago frigate Svjatoi Nikolai by Museovirasto Museiverket Finnish 
 Source: <https://sketchfab.com/3d-models/russian-archipelago-frigate-svjatoi-nikolai-2e0c2c37a55f48bba314c894ca5e5f0b>  
 Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): <https://creativecommons.org/licenses/by/4.0/>
 
-Video tutorial:
+Video tutorial\
 Source: <https://www.youtube.com/watch?v=kGEqaX4Y4bQ>
 
-Video for a introduction FFT and ocean rendering:
-<https://www.youtube.com/watch?v=ClW3fo94KR4>
+An introduction to Realistic Ocean Rendering through FFT - Fabio Suriano - Codemotion Rome 2017\
+Source: <https://www.youtube.com/watch?v=ClW3fo94KR4>
